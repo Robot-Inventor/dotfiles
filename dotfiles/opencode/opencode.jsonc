@@ -6,7 +6,7 @@
         "servers": {
             "browse": {
                 "type": "local",
-                "command": ["browse.exe", "mcp"],
+                "command": ["mise.exe", "-C", "C:/", "exec", "npm:@opencode/browse", "--", "browse", "mcp"],
                 "environment": {
                     "OPENCODE_BROWSER_RUNTIME": "auto-update"
                 }

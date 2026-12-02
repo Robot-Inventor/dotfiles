@@ -134,6 +134,6 @@ global = "zed"
 # {% endif %}
 
 [mcp_servers.browse]
-# Resolved via PATH on Windows and via WSL interop in WSL, so one username-free entry works in both.
-command = "browse.exe"
-args = ["mcp"]
+# Run from a Windows directory because cmd.exe cannot use a WSL UNC working directory.
+command = "mise.exe"
+args = ["-C", "C:/", "exec", "npm:@opencode/browse", "--", "browse", "mcp"]
