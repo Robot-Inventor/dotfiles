@@ -19,7 +19,7 @@ dir = "~/dotfiles"
 
 [tasks.sync-skills]
 description = "Sync global agent skills"
-run = "bun scripts/sync-skills.ts"
+run = "skills update -g -y"
 dir = "~/dotfiles"
 
 [tasks.sync-codex-catalog]
