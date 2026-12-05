@@ -85,19 +85,6 @@
         "enabled": true
     },
     "agent_servers": {
-        "OpenCode v2": {
-            "default_config_options": {
-                "mode": "build",
-                "effort": "low",
-                "model": "opencode-go/deepseek-v4.1-flash"
-            },
-            "type": "custom",
-            "command": "opencode",
-            "args": ["acp"],
-            "env": {
-                "OPENCODE_ENABLE_PARALLEL": "1"
-            }
-        },
         "codex-acp": {
             "default_config_options": {
                 "fast-mode": false,
