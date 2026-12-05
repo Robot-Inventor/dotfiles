@@ -270,5 +270,6 @@
     },
     "candidateWindowFontName": "",
     "suggestWindowFontName": "",
-    "rubyWindowFontName": ""
+    "rubyWindowFontName": "",
+    "allowZenzEmojiChanges": false
 }
