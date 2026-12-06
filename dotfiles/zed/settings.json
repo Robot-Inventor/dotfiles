@@ -85,6 +85,13 @@
         "enabled": true
     },
     "agent_servers": {
+        "OpenCode Bridge": {
+            "env": {
+                "OPENCODE_PASSWORD": "<server password>"
+            },
+            "type": "custom",
+            "command": "opencode-acp-bridge"
+        },
         "codex-acp": {
             "default_config_options": {
                 "fast-mode": false,
