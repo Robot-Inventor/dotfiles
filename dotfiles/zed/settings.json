@@ -86,8 +86,12 @@
     },
     "agent_servers": {
         "OpenCode Bridge": {
+            "args": [
+                "--show-synthetic",
+                "--shell-terminal"
+            ],
             "default_config_options": {
-                "model": "opencode-go/glm-5.3-flash"
+                "model": "opencode-go/deepseek-v4.1-flash"
             },
             "type": "custom",
             "command": "opencode-acp-bridge"
