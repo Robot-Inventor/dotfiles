@@ -24,5 +24,39 @@
             "resource": "opencode",
             "effect": "deny"
         }
-    ]
+    ],
+    "providers": {
+        "openai": {
+            "models": {
+                "gpt-6.1-sol": {
+                    "settings": {
+                        "reasoningEffort": "high"
+                    }
+                },
+                "gpt-6.2-sol": {
+                    "settings": {
+                        "reasoningEffort": "low"
+                    }
+                }
+            }
+        },
+        "opencode": {
+            "models": {
+                "deepseek-v4.1-flash": {
+                    "settings": {
+                        "reasoningEffort": "low"
+                    }
+                }
+            }
+        },
+        "zai-coding-plan": {
+            "models": {
+                "glm-5.3-flash": {
+                    "settings": {
+                        "reasoningEffort": "high"
+                    }
+                }
+            }
+        }
+    }
 }
