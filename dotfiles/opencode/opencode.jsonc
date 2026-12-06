@@ -40,7 +40,7 @@
                 }
             }
         },
-        "opencode": {
+        "opencode-go": {
             "models": {
                 "deepseek-v4.1-flash": {
                     "settings": {
