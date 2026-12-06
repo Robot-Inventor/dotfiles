@@ -86,8 +86,8 @@
     },
     "agent_servers": {
         "OpenCode Bridge": {
-            "env": {
-                "OPENCODE_PASSWORD": "<server password>"
+            "default_config_options": {
+                "model": "opencode-go/glm-5.3-flash"
             },
             "type": "custom",
             "command": "opencode-acp-bridge"
