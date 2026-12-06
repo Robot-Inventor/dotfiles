@@ -1,184 +1,4 @@
 {
-  "version": 3,
-  "skills": {
-    "find-skills": {
-      "source": "vercel-labs/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "skillPath": "skills/find-skills/SKILL.md",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "installedAt": "2026-05-02T05:52:01.786Z",
-      "updatedAt": "2026-07-19T12:58:02.375Z"
-    },
-    "review-loop": {
-      "source": "Robot-Inventor/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "skillPath": "skills/review-loop/SKILL.md",
-      "skillFolderHash": "51d3da8226beb9a8cfe0b826075e59b5107ee757",
-      "installedAt": "2026-06-28T16:50:21.827Z",
-      "updatedAt": "2026-11-24T04:02:10.928Z",
-      "commit": "b231abca7294b31bae6f7c3473750d03937a59f7"
-    },
-    "grilling": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/grilling/SKILL.md",
-      "skillFolderHash": "f551b6e0d219fdda0b6abf277f8f915b3127d1e9",
-      "installedAt": "2026-06-29T16:16:13.667Z",
-      "updatedAt": "2026-11-10T21:09:55.358Z"
-    },
-    "prove-it-diagnostics": {
-      "source": "Robot-Inventor/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "skillPath": "skills/prove-it-diagnostics/SKILL.md",
-      "skillFolderHash": "707f788371b279a3fcda533f9e40086a2bba314e",
-      "installedAt": "2026-07-03T14:16:10.530Z",
-      "updatedAt": "2026-11-11T00:42:13.003Z"
-    },
-    "identify-search-maintenance": {
-      "source": "Robot-Inventor/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "skillPath": "skills/identify-search-maintenance/SKILL.md",
-      "skillFolderHash": "28d77a39c00bba54750a1d21253048013442cb2f",
-      "installedAt": "2026-07-19T13:09:01.299Z",
-      "updatedAt": "2026-11-11T00:42:13.093Z"
-    },
-    "simple-engineering": {
-      "source": "Robot-Inventor/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "skillPath": "skills/simple-engineering/SKILL.md",
-      "skillFolderHash": "299378c42dfcd12e678441d1ea823f02cd0197e4",
-      "installedAt": "2026-08-02T19:45:29.897Z",
-      "updatedAt": "2026-11-11T00:42:13.153Z"
-    },
-    "web-master": {
-      "source": "Robot-Inventor/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "skillPath": "skills/web-master/SKILL.md",
-      "skillFolderHash": "2273d5bd7b7052ac3de7f394e79a8e3d999c0cdf",
-      "installedAt": "2026-08-09T19:15:35.264Z",
-      "updatedAt": "2026-11-11T00:42:13.212Z"
-    },
-    "ponytail": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail/SKILL.md",
-      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
-      "installedAt": "2026-08-10T20:47:27.563Z",
-      "updatedAt": "2026-10-20T17:46:58.888Z"
-    },
-    "ponytail-audit": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail-audit/SKILL.md",
-      "skillFolderHash": "0c1468092a2b011b7acd369becea098f0c17f1c0",
-      "installedAt": "2026-08-10T20:47:27.565Z",
-      "updatedAt": "2026-10-20T17:47:07.870Z"
-    },
-    "ponytail-debt": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail-debt/SKILL.md",
-      "skillFolderHash": "16c3b7953629510afa8f061f0fefa61a104e3020",
-      "installedAt": "2026-08-10T20:47:27.566Z",
-      "updatedAt": "2026-10-20T17:47:10.589Z"
-    },
-    "ponytail-gain": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail-gain/SKILL.md",
-      "skillFolderHash": "c41e9e90173ddc6844c0bc44a89ba739534e06b0",
-      "installedAt": "2026-08-10T20:47:27.567Z",
-      "updatedAt": "2026-10-20T17:47:20.038Z"
-    },
-    "ponytail-help": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail-help/SKILL.md",
-      "skillFolderHash": "f293d9e0ecff5da72cb4accf8a9e4717892cf0ad",
-      "installedAt": "2026-08-10T20:47:27.569Z",
-      "updatedAt": "2026-10-20T17:47:22.814Z"
-    },
-    "ponytail-review": {
-      "source": "DietrichGebert/ponytail",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "skillPath": "skills/ponytail-review/SKILL.md",
-      "skillFolderHash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
-      "installedAt": "2026-08-10T20:47:27.570Z",
-      "updatedAt": "2026-10-20T17:47:32.505Z"
-    },
-    "ArkType": {
-      "source": "Robot-Inventor/agent-skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "skillPath": "skills/arktype/SKILL.md",
-      "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
-      "installedAt": "2026-09-28T14:09:25.668Z",
-      "updatedAt": "2026-11-24T04:02:11.043Z",
-      "commit": "b231abca7294b31bae6f7c3473750d03937a59f7"
-    },
-    "security-audit": {
-      "source": "cloudflare/security-audit-skill",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
-      "skillPath": "skills/security-audit/SKILL.md",
-      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
-      "installedAt": "2026-10-22T15:56:42.683Z",
-      "updatedAt": "2026-10-22T15:56:42.683Z"
-    },
-    "modern-web-guidance": {
-      "source": "GoogleChrome/modern-web-guidance",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
-      "skillPath": "skills/modern-web-guidance/SKILL.md",
-      "skillFolderHash": "94cd548883b7cd735ee0d2bdd723c68a212a0933",
-      "installedAt": "2026-11-10T21:10:38.859Z",
-      "updatedAt": "2026-11-24T04:02:15.272Z",
-      "commit": "2b4aa13a72dd47cd135b06ce5abfccd92e19b24f"
-    },
-    "retro": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/retro/SKILL.md",
-      "skillFolderHash": "335c1862a43da9d629abafdb79ca0c0de118be08",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-11-10T21:15:28.775Z",
-      "updatedAt": "2026-11-10T21:15:28.775Z"
-    },
-    "writing-for-agents": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
-      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-11-10T21:24:19.289Z",
-      "updatedAt": "2026-11-10T21:24:19.289Z"
-    },
-    "tdd": {
-      "source": "mattpocock/skills",
-      "sourceType": "github",
-      "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "skillPath": "skills/engineering/tdd/SKILL.md",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
-      "pluginName": "mattpocock-skills",
-      "installedAt": "2026-11-10T21:54:08.779Z",
-      "updatedAt": "2026-11-10T21:54:08.779Z"
-    }
-  },
   "dismissed": {
     "findSkillsPrompt": true
   },
@@ -197,5 +17,188 @@
     "pi",
     "warp",
     "zed"
-  ]
+  ],
+  "skills": {
+    "ArkType": {
+      "commit": "8c29aaf86bd06471b50398b80db63cb5e618d859",
+      "installedAt": "2026-09-28T14:09:25.668Z",
+      "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
+      "skillPath": "skills/arktype/SKILL.md",
+      "source": "Robot-Inventor/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
+      "updatedAt": "2026-12-06T03:29:23.778Z"
+    },
+    "find-skills": {
+      "installedAt": "2026-05-02T05:52:01.786Z",
+      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/vercel-labs/skills.git",
+      "updatedAt": "2026-07-19T12:58:02.375Z"
+    },
+    "grilling": {
+      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "installedAt": "2026-06-29T16:16:13.667Z",
+      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
+      "skillPath": "skills/productivity/grilling/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T09:22:26.561Z"
+    },
+    "identify-search-maintenance": {
+      "installedAt": "2026-07-19T13:09:01.299Z",
+      "skillFolderHash": "28d77a39c00bba54750a1d21253048013442cb2f",
+      "skillPath": "skills/identify-search-maintenance/SKILL.md",
+      "source": "Robot-Inventor/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
+      "updatedAt": "2026-11-11T00:42:13.093Z"
+    },
+    "modern-web-guidance": {
+      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "installedAt": "2026-11-10T21:10:38.859Z",
+      "skillFolderHash": "c26284739d4cb94083277681a82e6a8dd8436ed6",
+      "skillPath": "skills/modern-web-guidance/SKILL.md",
+      "source": "GoogleChrome/modern-web-guidance",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
+      "updatedAt": "2026-12-05T09:22:30.689Z"
+    },
+    "ponytail": {
+      "installedAt": "2026-08-10T20:47:27.563Z",
+      "skillFolderHash": "e8d3fa76e7ff9223a784dbd4bcfc9ff46b3fa55d",
+      "skillPath": "skills/ponytail/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-10-20T17:46:58.888Z"
+    },
+    "ponytail-audit": {
+      "installedAt": "2026-08-10T20:47:27.565Z",
+      "skillFolderHash": "0c1468092a2b011b7acd369becea098f0c17f1c0",
+      "skillPath": "skills/ponytail-audit/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-10-20T17:47:07.870Z"
+    },
+    "ponytail-debt": {
+      "installedAt": "2026-08-10T20:47:27.566Z",
+      "skillFolderHash": "16c3b7953629510afa8f061f0fefa61a104e3020",
+      "skillPath": "skills/ponytail-debt/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-10-20T17:47:10.589Z"
+    },
+    "ponytail-gain": {
+      "installedAt": "2026-08-10T20:47:27.567Z",
+      "skillFolderHash": "c41e9e90173ddc6844c0bc44a89ba739534e06b0",
+      "skillPath": "skills/ponytail-gain/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-10-20T17:47:20.038Z"
+    },
+    "ponytail-help": {
+      "installedAt": "2026-08-10T20:47:27.569Z",
+      "skillFolderHash": "f293d9e0ecff5da72cb4accf8a9e4717892cf0ad",
+      "skillPath": "skills/ponytail-help/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-10-20T17:47:22.814Z"
+    },
+    "ponytail-review": {
+      "installedAt": "2026-08-10T20:47:27.570Z",
+      "skillFolderHash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
+      "skillPath": "skills/ponytail-review/SKILL.md",
+      "source": "DietrichGebert/ponytail",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
+      "updatedAt": "2026-10-20T17:47:32.505Z"
+    },
+    "prove-it-diagnostics": {
+      "installedAt": "2026-07-03T14:16:10.530Z",
+      "skillFolderHash": "707f788371b279a3fcda533f9e40086a2bba314e",
+      "skillPath": "skills/prove-it-diagnostics/SKILL.md",
+      "source": "Robot-Inventor/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
+      "updatedAt": "2026-11-11T00:42:13.003Z"
+    },
+    "retro": {
+      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "installedAt": "2026-11-10T21:15:28.775Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "b7bdff12ff1cf78179978ea0d316cff643b0cbc7",
+      "skillPath": "skills/engineering/retro/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-12-05T09:22:26.726Z"
+    },
+    "review-loop": {
+      "commit": "b231abca7294b31bae6f7c3473750d03937a59f7",
+      "installedAt": "2026-06-28T16:50:21.827Z",
+      "skillFolderHash": "51d3da8226beb9a8cfe0b826075e59b5107ee757",
+      "skillPath": "skills/review-loop/SKILL.md",
+      "source": "Robot-Inventor/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
+      "updatedAt": "2026-11-24T04:02:10.928Z"
+    },
+    "security-audit": {
+      "installedAt": "2026-10-22T15:56:42.683Z",
+      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
+      "skillPath": "skills/security-audit/SKILL.md",
+      "source": "cloudflare/security-audit-skill",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
+      "updatedAt": "2026-10-22T15:56:42.683Z"
+    },
+    "simple-engineering": {
+      "commit": "8c29aaf86bd06471b50398b80db63cb5e618d859",
+      "installedAt": "2026-08-02T19:45:29.897Z",
+      "skillFolderHash": "83cde47ab1b42903d5964f8411e85eb42f6e0945",
+      "skillPath": "skills/simple-engineering/SKILL.md",
+      "source": "Robot-Inventor/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
+      "updatedAt": "2026-12-05T09:22:26.337Z"
+    },
+    "tdd": {
+      "installedAt": "2026-11-10T21:54:08.779Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillPath": "skills/engineering/tdd/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-10T21:54:08.779Z"
+    },
+    "web-master": {
+      "installedAt": "2026-08-09T19:15:35.264Z",
+      "skillFolderHash": "2273d5bd7b7052ac3de7f394e79a8e3d999c0cdf",
+      "skillPath": "skills/web-master/SKILL.md",
+      "source": "Robot-Inventor/agent-skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
+      "updatedAt": "2026-11-11T00:42:13.212Z"
+    },
+    "writing-for-agents": {
+      "installedAt": "2026-11-10T21:24:19.289Z",
+      "pluginName": "mattpocock-skills",
+      "skillFolderHash": "ad2925850efb8973a72d2e666f7a975f9a2d4a9b",
+      "skillPath": "skills/productivity/writing-for-agents/SKILL.md",
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "sourceUrl": "https://github.com/mattpocock/skills.git",
+      "updatedAt": "2026-11-10T21:24:19.289Z"
+    }
+  },
+  "version": 3
 }
