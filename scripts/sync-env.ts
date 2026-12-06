@@ -40,6 +40,13 @@ switch (process.platform) {
         // setx, unlike a bare registry write, broadcasts WM_SETTINGCHANGE, so
         // programs started afterwards see the value without signing out.
         runQuiet("setx", [NAME, VALUE]);
+
+        // opencode-acp-bridge reads `HOME` instead of `USERPROFILE`
+        const userProfile = process.env.USERPROFILE;
+        if (userProfile) {
+            runQuiet("setx", ["HOME", userProfile]);
+        }
+
         break;
     }
 

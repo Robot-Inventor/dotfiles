@@ -49,7 +49,7 @@ run = "bun scripts/sync-mozkey.ts update-proto"
 dir = "~/dotfiles"
 
 [tasks.sync-env]
-description = "Set DO_NOT_TRACK as a persistent environment variable for the OS"
+description = "Persist DO_NOT_TRACK and set HOME to USERPROFILE on Windows"
 run = "bun scripts/sync-env.ts"
 dir = "~/dotfiles"
 
