@@ -86,7 +86,10 @@
     },
     "agent_servers": {
         "OpenCode Bridge": {
-            "args": ["--show-synthetic", "--shell-terminal"],
+            "args": [
+                "--show-synthetic",
+                "--shell-terminal"
+            ],
             "default_config_options": {
                 "model": "zai-coding-plan/glm-5.3-flash"
             },
@@ -269,8 +272,5 @@
             // Ref: https://github.com/oxc-project/oxc/issues/26613
             "debounce_ms": 1000
         }
-    },
-    "git": {
-        "worktree_directory": "R:\\worktrees"
     }
 }
