@@ -67,7 +67,7 @@
         "diagnostic_badges": true,
         "hide_root": true,
         "bold_folder_labels": true,
-        "default_width": 250
+        "default_width": 275
     },
     "git_panel": {
         "folder_indicator": "icon",
