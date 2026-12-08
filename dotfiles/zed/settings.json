@@ -76,7 +76,7 @@
         "show_count_badge": true,
         "file_icons": true,
         "tree_view": true,
-        "default_width": 250
+        "default_width": 275
     },
     "terminal": {
         "default_height": 300
