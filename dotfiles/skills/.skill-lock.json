@@ -20,14 +20,14 @@
   ],
   "skills": {
     "ArkType": {
-      "commit": "8c29aaf86bd06471b50398b80db63cb5e618d859",
+      "commit": "e1db0d8e8033fe884dc751c6a830458ce27a0d46",
       "installedAt": "2026-09-28T14:09:25.668Z",
       "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
       "skillPath": "skills/arktype/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-06T22:12:29.353Z"
+      "updatedAt": "2026-12-08T08:39:07.099Z"
     },
     "find-skills": {
       "installedAt": "2026-05-02T05:52:01.786Z",
@@ -58,14 +58,14 @@
       "updatedAt": "2026-11-11T00:42:13.093Z"
     },
     "modern-web-guidance": {
-      "commit": "9eb7c2884b645e85d6da1731fcaa96f5146f01a6",
+      "commit": "583b65a74d801452949eee62242c1e432b804b1e",
       "installedAt": "2026-11-10T21:10:38.859Z",
-      "skillFolderHash": "c26284739d4cb94083277681a82e6a8dd8436ed6",
+      "skillFolderHash": "ab1fd09aa5c32e4d395b4cedd2a6660d06caf098",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
       "source": "GoogleChrome/modern-web-guidance",
       "sourceType": "github",
       "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
-      "updatedAt": "2026-12-05T09:22:30.689Z"
+      "updatedAt": "2026-12-08T08:39:11.963Z"
     },
     "ponytail": {
       "installedAt": "2026-08-10T20:47:27.563Z",
@@ -142,14 +142,14 @@
       "updatedAt": "2026-12-05T09:22:26.726Z"
     },
     "review-loop": {
-      "commit": "b231abca7294b31bae6f7c3473750d03937a59f7",
+      "commit": "e1db0d8e8033fe884dc751c6a830458ce27a0d46",
       "installedAt": "2026-06-28T16:50:21.827Z",
-      "skillFolderHash": "51d3da8226beb9a8cfe0b826075e59b5107ee757",
+      "skillFolderHash": "12df2d36336e62ac8ce31067e5999754ea15434d",
       "skillPath": "skills/review-loop/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-11-24T04:02:10.928Z"
+      "updatedAt": "2026-12-08T08:39:07.227Z"
     },
     "security-audit": {
       "installedAt": "2026-10-22T15:56:42.683Z",
