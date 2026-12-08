@@ -3,17 +3,17 @@
 [tasks.bootstrap]
 description = "Upgrade tools and apply dotfiles"
 run = [
-  "mise self-update -y",
-  "mise upgrade",
-  "mise bootstrap packages apply",
-  "mise bootstrap packages upgrade",
-  "bun install --frozen-lockfile",
-  "mise run sync-skills",
-  "mise run sync-codex-catalog",
-  "mise run sync-zen",
-  "mise run sync-mozkey",
-  "mise run sync-env",
-  "codex plugin marketplace upgrade"
+    "mise self-update -y",
+    "mise upgrade",
+    "mise bootstrap packages apply",
+    "mise bootstrap packages upgrade",
+    "bun install --frozen-lockfile",
+    "mise run sync-skills",
+    "mise run sync-codex-catalog",
+    "mise run sync-zen",
+    "mise run sync-mozkey",
+    "mise run sync-env",
+    "codex plugin marketplace upgrade"
 ]
 dir = "~/dotfiles"
 
@@ -113,7 +113,7 @@ variants = [{ os = "windows", target = "~/Documents/PowerShell/Microsoft.PowerSh
 [dotfiles.windowsTerminal]
 source = "~/dotfiles/dotfiles/windows-terminal/settings.json"
 variants = [
-  { os = "windows", target = "~/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json" },
+    { os = "windows", target = "~/AppData/Local/Packages/Microsoft.WindowsTerminal_8wekyb3d8bbwe/LocalState/settings.json" }
 ]
 
 [dotfiles.wsl]
@@ -135,7 +135,7 @@ variants = [{ os = "linux", target = "~/.config/fish/functions/fish_user_key_bin
 [dotfiles.zed]
 source = "~/dotfiles/dotfiles/zed"
 variants = [
-  { os = "windows", target = "~/AppData/Roaming/Zed" },
-  { os = "macos", target = "~/.config/zed" },
-  { os = "linux", target = "~/.config/zed" },
+    { os = "windows", target = "~/AppData/Roaming/Zed" },
+    { os = "macos", target = "~/.config/zed" },
+    { os = "linux", target = "~/.config/zed" }
 ]

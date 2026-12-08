@@ -26,7 +26,10 @@ user_pref("zia.acrylic-reset", true);
 user_pref("zia.cards.blur", true);
 user_pref("zia.compact.sidebar-blur", false);
 user_pref("zia.essentials.zia-width", true);
-user_pref("zia.extensionIcons.changing", "[\"@react-devtools\",\"uBlock0@raymondhill.net\",\"{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}\",\"78272b6fa58f4a1abaac99321d503a20@proton.me\"]");
+user_pref(
+    "zia.extensionIcons.changing",
+    '["@react-devtools","uBlock0@raymondhill.net","{7a7a4a92-a2a0-41d1-9fd7-1e92480d612d}","78272b6fa58f4a1abaac99321d503a20@proton.me"]'
+);
 user_pref("zia.features.folder-icon-suggest", true);
 user_pref("zia.features.tab-numbers", false);
 user_pref("zia.features.undo-close", false);

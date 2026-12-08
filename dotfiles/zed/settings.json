@@ -86,10 +86,7 @@
     },
     "agent_servers": {
         "OpenCode Bridge": {
-            "args": [
-                "--show-synthetic",
-                "--shell-terminal"
-            ],
+            "args": ["--show-synthetic", "--shell-terminal"],
             "default_config_options": {
                 "model": "zai-coding-plan/glm-5.3-flash"
             },

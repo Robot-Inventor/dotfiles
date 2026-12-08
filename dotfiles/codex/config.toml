@@ -25,12 +25,12 @@ sandbox = "elevated"
 
 [tui]
 status_line = [
-  "model-with-reasoning",
-  "context-remaining",
-  "git-branch",
-  "context-used",
-  "five-hour-limit",
-  "weekly-limit",
+    "model-with-reasoning",
+    "context-remaining",
+    "git-branch",
+    "context-used",
+    "five-hour-limit",
+    "weekly-limit"
 ]
 screen_reader_detection_done = true
 

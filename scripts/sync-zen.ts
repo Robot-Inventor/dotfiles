@@ -326,9 +326,7 @@ const exportPrefs = async (profileDir: string): Promise<void> => {
         .split(/\r?\n/)
         .filter((line) => {
             const name = prefName(line);
-            return name !== null
-                && prefixes.some((prefix) => name.startsWith(prefix))
-                && !excludedPrefs.has(name);
+            return name !== null && prefixes.some((prefix) => name.startsWith(prefix)) && !excludedPrefs.has(name);
         })
         .sort();
 
