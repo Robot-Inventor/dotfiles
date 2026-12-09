@@ -71,6 +71,11 @@ dir = "~/dotfiles"
 
 [settings]
 tool_update.global_auto = true
+minimum_release_age_excludes = [
+    "github:Robot-Inventor/opencode-acp-bridge",
+    "codex",
+    "opencode",
+]
 
 [env]
 # Cover tools started through mise right away; `mise run sync-env` also writes
