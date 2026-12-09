@@ -1,7 +1,7 @@
 # AGENTS.md
 
 - This computer is shared with a human. Computing resources are finite, so be considerate of the human working on the same computer when executing commands.
-- If `request_user_input` tool or `question` tool is available, actively use it when asking multiple questions at once or when presenting multiple options.
+- If the `request_user_input` or `question` tools are available, use them actively, especially during grilling sessions.
 - After completing the task, delete any temporary files you created for verification.
 - You must not create commits or pull requests without explicit instructions from the user. You may create a commit if you are asked to resolve a conflict.
 - When writing or modifying tests, read the `tdd` skill for test-design guidance. Apply its guidance on behavioral tests, public interfaces, and independent expected values. Follow project-specific testing and mocking policies.
