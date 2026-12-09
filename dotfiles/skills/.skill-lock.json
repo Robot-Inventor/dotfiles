@@ -20,14 +20,14 @@
   ],
   "skills": {
     "ArkType": {
-      "commit": "304d3ab160e73ee704c7e06e4914532a00134481",
+      "commit": "eb9ce144123d04d095f31654283d12a6e2f7fc38",
       "installedAt": "2026-09-28T14:09:25.668Z",
       "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
       "skillPath": "skills/arktype/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-09T08:24:23.813Z"
+      "updatedAt": "2026-12-09T13:54:53.446Z"
     },
     "find-skills": {
       "installedAt": "2026-05-02T05:52:01.786Z",
@@ -39,14 +39,14 @@
       "updatedAt": "2026-07-19T12:58:02.375Z"
     },
     "grilling": {
-      "commit": "4536c43243015826ff5a107fa6379f3f2419ae6c",
+      "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
       "installedAt": "2026-06-29T16:16:13.667Z",
-      "skillFolderHash": "cc8ff87b358cf0330007c7538574bc274154869a",
+      "skillFolderHash": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
       "skillPath": "skills/productivity/grilling/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-12-05T09:22:26.561Z"
+      "updatedAt": "2026-12-09T13:54:53.931Z"
     },
     "identify-search-maintenance": {
       "installedAt": "2026-07-19T13:09:01.299Z",
@@ -142,14 +142,14 @@
       "updatedAt": "2026-12-05T09:22:26.726Z"
     },
     "review-loop": {
-      "commit": "304d3ab160e73ee704c7e06e4914532a00134481",
+      "commit": "eb9ce144123d04d095f31654283d12a6e2f7fc38",
       "installedAt": "2026-06-28T16:50:21.827Z",
-      "skillFolderHash": "7fb1bdb19ac5ab7e5537af7097a81bf8a4f3defd",
+      "skillFolderHash": "6db8ebc060c92b05202ee2aeee94818c9f308ed4",
       "skillPath": "skills/review-loop/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-09T08:24:24.209Z"
+      "updatedAt": "2026-12-09T13:54:53.572Z"
     },
     "security-audit": {
       "installedAt": "2026-10-22T15:56:42.683Z",
@@ -161,14 +161,14 @@
       "updatedAt": "2026-10-22T15:56:42.683Z"
     },
     "simple-engineering": {
-      "commit": "8c29aaf86bd06471b50398b80db63cb5e618d859",
+      "commit": "eb9ce144123d04d095f31654283d12a6e2f7fc38",
       "installedAt": "2026-08-02T19:45:29.897Z",
-      "skillFolderHash": "83cde47ab1b42903d5964f8411e85eb42f6e0945",
+      "skillFolderHash": "652e95adbd0ae2d0cef10996c0dfa27db91405fe",
       "skillPath": "skills/simple-engineering/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-05T09:22:26.337Z"
+      "updatedAt": "2026-12-09T13:54:53.697Z"
     },
     "tdd": {
       "installedAt": "2026-11-10T21:54:08.779Z",
