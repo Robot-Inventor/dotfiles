@@ -271,5 +271,2047 @@
     "candidateWindowFontName": "",
     "suggestWindowFontName": "",
     "rubyWindowFontName": "",
-    "allowZenzEmojiChanges": false
+    "allowZenzEmojiChanges": false,
+    "rubyWindowPlacementMode": "RUBY_WINDOW_FOLLOW_PREEDIT",
+    "rubyWindowFixedXPercent": 50,
+    "rubyWindowFixedYPercent": 50,
+    "rubyWindowFixedOffsetX": 0,
+    "rubyWindowFixedOffsetY": 0,
+    "rubyWindowFixedWrapWidthPercent": 90,
+    "enableEnglishInputExceptions": true,
+    "englishInputExceptions": [
+        {
+            "input": "acer",
+            "preferred": "Acer",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "acer"
+        },
+        {
+            "input": "airpods",
+            "preferred": "AirPods",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "airpods"
+        },
+        {
+            "input": "airtag",
+            "preferred": "AirTag",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "airtag"
+        },
+        {
+            "input": "almalinux",
+            "preferred": "AlmaLinux",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "almalinux"
+        },
+        {
+            "input": "alphabet",
+            "preferred": "Alphabet",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "alphabet"
+        },
+        {
+            "input": "amazon",
+            "preferred": "Amazon",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "amazon"
+        },
+        {
+            "input": "amd",
+            "preferred": "AMD",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "amd"
+        },
+        {
+            "input": "android",
+            "preferred": "Android",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "android"
+        },
+        {
+            "input": "angular",
+            "preferred": "Angular",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "angular"
+        },
+        {
+            "input": "ansible",
+            "preferred": "Ansible",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "ansible"
+        },
+        {
+            "input": "anthropic",
+            "preferred": "Anthropic",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "anthropic"
+        },
+        {
+            "input": "anthy",
+            "preferred": "Anthy",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "anthy"
+        },
+        {
+            "input": "apache",
+            "preferred": "Apache",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "apache"
+        },
+        {
+            "input": "api",
+            "preferred": "API",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "api"
+        },
+        {
+            "input": "apple",
+            "preferred": "Apple",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "apple"
+        },
+        {
+            "input": "arm",
+            "preferred": "Arm",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "arm"
+        },
+        {
+            "input": "asr",
+            "preferred": "ASR",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "asr"
+        },
+        {
+            "input": "astro",
+            "preferred": "Astro",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "astro"
+        },
+        {
+            "input": "asus",
+            "preferred": "ASUS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "asus"
+        },
+        {
+            "input": "atok",
+            "preferred": "ATOK",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "atok"
+        },
+        {
+            "input": "atom",
+            "preferred": "Atom",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "atom"
+        },
+        {
+            "input": "autohotkey",
+            "preferred": "AutoHotkey",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "autohotkey"
+        },
+        {
+            "input": "aws",
+            "preferred": "AWS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "aws"
+        },
+        {
+            "input": "azure",
+            "preferred": "Azure",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "azure"
+        },
+        {
+            "input": "babel",
+            "preferred": "Babel",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "babel"
+        },
+        {
+            "input": "bash",
+            "preferred": "Bash",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "bash"
+        },
+        {
+            "input": "bigquery",
+            "preferred": "BigQuery",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "bigquery"
+        },
+        {
+            "input": "bitbucket",
+            "preferred": "Bitbucket",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "bitbucket"
+        },
+        {
+            "input": "blender",
+            "preferred": "Blender",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "blender"
+        },
+        {
+            "input": "brave",
+            "preferred": "Brave",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "brave"
+        },
+        {
+            "input": "buildkit",
+            "preferred": "BuildKit",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "buildkit"
+        },
+        {
+            "input": "caddy",
+            "preferred": "Caddy",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "caddy"
+        },
+        {
+            "input": "canva",
+            "preferred": "Canva",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "canva"
+        },
+        {
+            "input": "cassandra",
+            "preferred": "Cassandra",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "cassandra"
+        },
+        {
+            "input": "centos",
+            "preferred": "CentOS",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "centos"
+        },
+        {
+            "input": "chatgpt",
+            "preferred": "ChatGPT",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "chatgpt"
+        },
+        {
+            "input": "chef",
+            "preferred": "Chef",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "chef"
+        },
+        {
+            "input": "chrome",
+            "preferred": "Chrome",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "chrome"
+        },
+        {
+            "input": "chromeos",
+            "preferred": "ChromeOS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "chromeos"
+        },
+        {
+            "input": "chromium",
+            "preferred": "Chromium",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "chromium"
+        },
+        {
+            "input": "cicd",
+            "preferred": "CI/CD",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "cicd"
+        },
+        {
+            "input": "claude",
+            "preferred": "Claude",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "claude"
+        },
+        {
+            "input": "cli",
+            "preferred": "CLI",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "cli"
+        },
+        {
+            "input": "clickhouse",
+            "preferred": "ClickHouse",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "clickhouse"
+        },
+        {
+            "input": "clojure",
+            "preferred": "Clojure",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "clojure"
+        },
+        {
+            "input": "cloudflare",
+            "preferred": "Cloudflare",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "cloudflare"
+        },
+        {
+            "input": "cockroachdb",
+            "preferred": "CockroachDB",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "cockroachdb"
+        },
+        {
+            "input": "codeberg",
+            "preferred": "Codeberg",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "codeberg"
+        },
+        {
+            "input": "codex",
+            "preferred": "Codex",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "codex"
+        },
+        {
+            "input": "consul",
+            "preferred": "Consul",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "consul"
+        },
+        {
+            "input": "couchdb",
+            "preferred": "CouchDB",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "couchdb"
+        },
+        {
+            "input": "css",
+            "preferred": "CSS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "css"
+        },
+        {
+            "input": "csv",
+            "preferred": "CSV",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "csv"
+        },
+        {
+            "input": "cursor",
+            "preferred": "Cursor",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "cursor"
+        },
+        {
+            "input": "cypress",
+            "preferred": "Cypress",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "cypress"
+        },
+        {
+            "input": "dalle",
+            "preferred": "DALL-E",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "dalle"
+        },
+        {
+            "input": "dart",
+            "preferred": "Dart",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "dart"
+        },
+        {
+            "input": "debian",
+            "preferred": "Debian",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "debian"
+        },
+        {
+            "input": "deepseek",
+            "preferred": "DeepSeek",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "deepseek"
+        },
+        {
+            "input": "dell",
+            "preferred": "Dell",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "dell"
+        },
+        {
+            "input": "devops",
+            "preferred": "DevOps",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "devops"
+        },
+        {
+            "input": "digitalocean",
+            "preferred": "DigitalOcean",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "digitalocean"
+        },
+        {
+            "input": "discord",
+            "preferred": "Discord",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "discord"
+        },
+        {
+            "input": "docker",
+            "preferred": "Docker",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "docker"
+        },
+        {
+            "input": "drizzle",
+            "preferred": "Drizzle",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "drizzle"
+        },
+        {
+            "input": "dry",
+            "preferred": "DRY",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "dry"
+        },
+        {
+            "input": "duckdb",
+            "preferred": "DuckDB",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "duckdb"
+        },
+        {
+            "input": "dynamodb",
+            "preferred": "DynamoDB",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "dynamodb"
+        },
+        {
+            "input": "edge",
+            "preferred": "Edge",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "edge"
+        },
+        {
+            "input": "electron",
+            "preferred": "Electron",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "electron"
+        },
+        {
+            "input": "elixir",
+            "preferred": "Elixir",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "elixir"
+        },
+        {
+            "input": "emacs",
+            "preferred": "Emacs",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "emacs"
+        },
+        {
+            "input": "envoy",
+            "preferred": "Envoy",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "envoy"
+        },
+        {
+            "input": "erlang",
+            "preferred": "Erlang",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "erlang"
+        },
+        {
+            "input": "eslint",
+            "preferred": "ESLint",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "eslint"
+        },
+        {
+            "input": "everything",
+            "preferred": "Everything",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "everything"
+        },
+        {
+            "input": "expo",
+            "preferred": "Expo",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "expo"
+        },
+        {
+            "input": "fcitx",
+            "preferred": "Fcitx",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "fcitx"
+        },
+        {
+            "input": "fedora",
+            "preferred": "Fedora",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "fedora"
+        },
+        {
+            "input": "figma",
+            "preferred": "Figma",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "figma"
+        },
+        {
+            "input": "firebase",
+            "preferred": "Firebase",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "firebase"
+        },
+        {
+            "input": "firefox",
+            "preferred": "Firefox",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "firefox"
+        },
+        {
+            "input": "firestore",
+            "preferred": "Firestore",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "firestore"
+        },
+        {
+            "input": "fish",
+            "preferred": "Fish",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "fish"
+        },
+        {
+            "input": "floorp",
+            "preferred": "Floorp",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "floorp"
+        },
+        {
+            "input": "flutter",
+            "preferred": "Flutter",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "flutter"
+        },
+        {
+            "input": "forgejo",
+            "preferred": "Forgejo",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "forgejo"
+        },
+        {
+            "input": "freebsd",
+            "preferred": "FreeBSD",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "freebsd"
+        },
+        {
+            "input": "gboard",
+            "preferred": "Gboard",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "gboard"
+        },
+        {
+            "input": "gcp",
+            "preferred": "GCP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "gcp"
+        },
+        {
+            "input": "gemini",
+            "preferred": "Gemini",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "gemini"
+        },
+        {
+            "input": "git",
+            "preferred": "Git",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "git"
+        },
+        {
+            "input": "gitea",
+            "preferred": "Gitea",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "gitea"
+        },
+        {
+            "input": "github",
+            "preferred": "GitHub",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "github"
+        },
+        {
+            "input": "gitlab",
+            "preferred": "GitLab",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "gitlab"
+        },
+        {
+            "input": "godot",
+            "preferred": "Godot",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "godot"
+        },
+        {
+            "input": "goland",
+            "preferred": "GoLand",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "goland"
+        },
+        {
+            "input": "golang",
+            "preferred": "Go",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "golang"
+        },
+        {
+            "input": "gpt",
+            "preferred": "GPT",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "gpt"
+        },
+        {
+            "input": "gravatar",
+            "preferred": "Gravatar",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "gravatar"
+        },
+        {
+            "input": "groovy",
+            "preferred": "Groovy",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "groovy"
+        },
+        {
+            "input": "haproxy",
+            "preferred": "HAProxy",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "haproxy"
+        },
+        {
+            "input": "haskell",
+            "preferred": "Haskell",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "haskell"
+        },
+        {
+            "input": "helm",
+            "preferred": "Helm",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "helm"
+        },
+        {
+            "input": "heroku",
+            "preferred": "Heroku",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "heroku"
+        },
+        {
+            "input": "hetzner",
+            "preferred": "Hetzner",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "hetzner"
+        },
+        {
+            "input": "homepod",
+            "preferred": "HomePod",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "homepod"
+        },
+        {
+            "input": "hp",
+            "preferred": "HP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "hp"
+        },
+        {
+            "input": "html",
+            "preferred": "HTML",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "html"
+        },
+        {
+            "input": "http",
+            "preferred": "HTTP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "http"
+        },
+        {
+            "input": "https",
+            "preferred": "HTTPS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "https"
+        },
+        {
+            "input": "huggingface",
+            "preferred": "HuggingFace",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "huggingface"
+        },
+        {
+            "input": "ibus",
+            "preferred": "IBus",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ibus"
+        },
+        {
+            "input": "ide",
+            "preferred": "IDE",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ide"
+        },
+        {
+            "input": "illustrator",
+            "preferred": "Illustrator",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "illustrator"
+        },
+        {
+            "input": "imac",
+            "preferred": "iMac",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "imac"
+        },
+        {
+            "input": "indesign",
+            "preferred": "InDesign",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "indesign"
+        },
+        {
+            "input": "influxdb",
+            "preferred": "InfluxDB",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "influxdb"
+        },
+        {
+            "input": "intel",
+            "preferred": "Intel",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "intel"
+        },
+        {
+            "input": "intellij",
+            "preferred": "IntelliJ",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "intellij"
+        },
+        {
+            "input": "ios",
+            "preferred": "iOS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ios"
+        },
+        {
+            "input": "ipad",
+            "preferred": "iPad",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ipad"
+        },
+        {
+            "input": "ipados",
+            "preferred": "iPadOS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ipados"
+        },
+        {
+            "input": "iphone",
+            "preferred": "iPhone",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "iphone"
+        },
+        {
+            "input": "istio",
+            "preferred": "Istio",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "istio"
+        },
+        {
+            "input": "java",
+            "preferred": "Java",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "java"
+        },
+        {
+            "input": "javascript",
+            "preferred": "JavaScript",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "javascript"
+        },
+        {
+            "input": "jest",
+            "preferred": "Jest",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "jest"
+        },
+        {
+            "input": "jquery",
+            "preferred": "jQuery",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "jquery"
+        },
+        {
+            "input": "json",
+            "preferred": "JSON",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "json"
+        },
+        {
+            "input": "julia",
+            "preferred": "Julia",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "julia"
+        },
+        {
+            "input": "juman",
+            "preferred": "JUMAN",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "juman"
+        },
+        {
+            "input": "keyboardio",
+            "preferred": "Keyboardio",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "keyboardio"
+        },
+        {
+            "input": "kiss",
+            "preferred": "KISS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "kiss"
+        },
+        {
+            "input": "kotlin",
+            "preferred": "Kotlin",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "kotlin"
+        },
+        {
+            "input": "kubernetes",
+            "preferred": "Kubernetes",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "kubernetes"
+        },
+        {
+            "input": "kustomize",
+            "preferred": "Kustomize",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "kustomize"
+        },
+        {
+            "input": "langchain",
+            "preferred": "LangChain",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "langchain"
+        },
+        {
+            "input": "lenovo",
+            "preferred": "Lenovo",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "lenovo"
+        },
+        {
+            "input": "lightroom",
+            "preferred": "Lightroom",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "lightroom"
+        },
+        {
+            "input": "linkerd",
+            "preferred": "Linkerd",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "linkerd"
+        },
+        {
+            "input": "linode",
+            "preferred": "Linode",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "linode"
+        },
+        {
+            "input": "linux",
+            "preferred": "Linux",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "linux"
+        },
+        {
+            "input": "litellm",
+            "preferred": "LiteLLM",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "litellm"
+        },
+        {
+            "input": "llama",
+            "preferred": "Llama",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "llama"
+        },
+        {
+            "input": "llamaindex",
+            "preferred": "LlamaIndex",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "llamaindex"
+        },
+        {
+            "input": "llm",
+            "preferred": "LLM",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "llm"
+        },
+        {
+            "input": "logitech",
+            "preferred": "Logitech",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "logitech"
+        },
+        {
+            "input": "macbook",
+            "preferred": "MacBook",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "macbook"
+        },
+        {
+            "input": "macos",
+            "preferred": "macOS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "macos"
+        },
+        {
+            "input": "manjaro",
+            "preferred": "Manjaro",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "manjaro"
+        },
+        {
+            "input": "mariadb",
+            "preferred": "MariaDB",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "mariadb"
+        },
+        {
+            "input": "marktext",
+            "preferred": "MarkText",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "marktext"
+        },
+        {
+            "input": "mecab",
+            "preferred": "MeCab",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "mecab"
+        },
+        {
+            "input": "memcached",
+            "preferred": "Memcached",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "memcached"
+        },
+        {
+            "input": "mercurial",
+            "preferred": "Mercurial",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "mercurial"
+        },
+        {
+            "input": "meta",
+            "preferred": "Meta",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "meta"
+        },
+        {
+            "input": "microsoft",
+            "preferred": "Microsoft",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "microsoft"
+        },
+        {
+            "input": "mistral",
+            "preferred": "Mistral",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "mistral"
+        },
+        {
+            "input": "ml",
+            "preferred": "ML",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ml"
+        },
+        {
+            "input": "mongodb",
+            "preferred": "MongoDB",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "mongodb"
+        },
+        {
+            "input": "mozc",
+            "preferred": "Mozc",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "mozc"
+        },
+        {
+            "input": "mozilla",
+            "preferred": "Mozilla",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "mozilla"
+        },
+        {
+            "input": "mozkey",
+            "preferred": "Mozkey",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "mozkey"
+        },
+        {
+            "input": "msime",
+            "preferred": "MS-IME",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "msime"
+        },
+        {
+            "input": "mysql",
+            "preferred": "MySQL",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "mysql"
+        },
+        {
+            "input": "neon",
+            "preferred": "Neon",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "neon"
+        },
+        {
+            "input": "neovim",
+            "preferred": "Neovim",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "neovim"
+        },
+        {
+            "input": "netbsd",
+            "preferred": "NetBSD",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "netbsd"
+        },
+        {
+            "input": "netflix",
+            "preferred": "Netflix",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "netflix"
+        },
+        {
+            "input": "netlify",
+            "preferred": "Netlify",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "netlify"
+        },
+        {
+            "input": "nextjs",
+            "preferred": "Next.js",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "nextjs"
+        },
+        {
+            "input": "nginx",
+            "preferred": "NGINX",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "nginx"
+        },
+        {
+            "input": "nlp",
+            "preferred": "NLP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "nlp"
+        },
+        {
+            "input": "nomad",
+            "preferred": "Nomad",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "nomad"
+        },
+        {
+            "input": "nosql",
+            "preferred": "NoSQL",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "nosql"
+        },
+        {
+            "input": "nuxt",
+            "preferred": "Nuxt",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "nuxt"
+        },
+        {
+            "input": "nvidia",
+            "preferred": "NVIDIA",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "nvidia"
+        },
+        {
+            "input": "ocaml",
+            "preferred": "OCaml",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ocaml"
+        },
+        {
+            "input": "ocr",
+            "preferred": "OCR",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ocr"
+        },
+        {
+            "input": "ollama",
+            "preferred": "Ollama",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ollama"
+        },
+        {
+            "input": "oop",
+            "preferred": "OOP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "oop"
+        },
+        {
+            "input": "openai",
+            "preferred": "OpenAI",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "openai"
+        },
+        {
+            "input": "openbsd",
+            "preferred": "OpenBSD",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "openbsd"
+        },
+        {
+            "input": "opensuse",
+            "preferred": "openSUSE",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "opensuse"
+        },
+        {
+            "input": "opentofu",
+            "preferred": "OpenTofu",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "opentofu"
+        },
+        {
+            "input": "packer",
+            "preferred": "Packer",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "packer"
+        },
+        {
+            "input": "perl",
+            "preferred": "Perl",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "perl"
+        },
+        {
+            "input": "photoshop",
+            "preferred": "Photoshop",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "photoshop"
+        },
+        {
+            "input": "playwright",
+            "preferred": "Playwright",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "playwright"
+        },
+        {
+            "input": "podman",
+            "preferred": "Podman",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "podman"
+        },
+        {
+            "input": "postgresql",
+            "preferred": "PostgreSQL",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "postgresql"
+        },
+        {
+            "input": "powershell",
+            "preferred": "PowerShell",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "powershell"
+        },
+        {
+            "input": "powertoys",
+            "preferred": "PowerToys",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "powertoys"
+        },
+        {
+            "input": "prettier",
+            "preferred": "Prettier",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "prettier"
+        },
+        {
+            "input": "prisma",
+            "preferred": "Prisma",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "prisma"
+        },
+        {
+            "input": "prometheus",
+            "preferred": "Prometheus",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "prometheus"
+        },
+        {
+            "input": "puppet",
+            "preferred": "Puppet",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "puppet"
+        },
+        {
+            "input": "pycharm",
+            "preferred": "PyCharm",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "pycharm"
+        },
+        {
+            "input": "python",
+            "preferred": "Python",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "python"
+        },
+        {
+            "input": "qmk",
+            "preferred": "QMK",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "qmk"
+        },
+        {
+            "input": "qualcomm",
+            "preferred": "Qualcomm",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "qualcomm"
+        },
+        {
+            "input": "quic",
+            "preferred": "QUIC",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "quic"
+        },
+        {
+            "input": "qwen",
+            "preferred": "Qwen",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "qwen"
+        },
+        {
+            "input": "razer",
+            "preferred": "Razer",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "razer"
+        },
+        {
+            "input": "react",
+            "preferred": "React",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "react"
+        },
+        {
+            "input": "reddit",
+            "preferred": "Reddit",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "reddit"
+        },
+        {
+            "input": "redis",
+            "preferred": "Redis",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "redis"
+        },
+        {
+            "input": "remix",
+            "preferred": "Remix",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "remix"
+        },
+        {
+            "input": "rest",
+            "preferred": "REST",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "rest"
+        },
+        {
+            "input": "rlang",
+            "preferred": "R",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "rlang"
+        },
+        {
+            "input": "ruby",
+            "preferred": "Ruby",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ruby"
+        },
+        {
+            "input": "rust",
+            "preferred": "Rust",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "rust"
+        },
+        {
+            "input": "safari",
+            "preferred": "Safari",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "safari"
+        },
+        {
+            "input": "samsung",
+            "preferred": "Samsung",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "samsung"
+        },
+        {
+            "input": "scala",
+            "preferred": "Scala",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "scala"
+        },
+        {
+            "input": "sdk",
+            "preferred": "SDK",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sdk"
+        },
+        {
+            "input": "sequelize",
+            "preferred": "Sequelize",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sequelize"
+        },
+        {
+            "input": "sftp",
+            "preferred": "SFTP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sftp"
+        },
+        {
+            "input": "shell",
+            "preferred": "Shell",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "shell"
+        },
+        {
+            "input": "sketch",
+            "preferred": "Sketch",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sketch"
+        },
+        {
+            "input": "skk",
+            "preferred": "SKK",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "skk"
+        },
+        {
+            "input": "slack",
+            "preferred": "Slack",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "slack"
+        },
+        {
+            "input": "slm",
+            "preferred": "SLM",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "slm"
+        },
+        {
+            "input": "snowflake",
+            "preferred": "Snowflake",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "snowflake"
+        },
+        {
+            "input": "soap",
+            "preferred": "SOAP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "soap"
+        },
+        {
+            "input": "solid",
+            "preferred": "SOLID",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "solid"
+        },
+        {
+            "input": "sony",
+            "preferred": "Sony",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sony"
+        },
+        {
+            "input": "sourceforge",
+            "preferred": "SourceForge",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "sourceforge"
+        },
+        {
+            "input": "sql",
+            "preferred": "SQL",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sql"
+        },
+        {
+            "input": "sqlalchemy",
+            "preferred": "SQLAlchemy",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sqlalchemy"
+        },
+        {
+            "input": "sqlite",
+            "preferred": "SQLite",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "sqlite"
+        },
+        {
+            "input": "ssh",
+            "preferred": "SSH",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ssh"
+        },
+        {
+            "input": "ssl",
+            "preferred": "SSL",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ssl"
+        },
+        {
+            "input": "stackexchange",
+            "preferred": "StackExchange",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "stackexchange"
+        },
+        {
+            "input": "stackoverflow",
+            "preferred": "StackOverflow",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "stackoverflow"
+        },
+        {
+            "input": "stt",
+            "preferred": "STT",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "stt"
+        },
+        {
+            "input": "sudachi",
+            "preferred": "Sudachi",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "sudachi"
+        },
+        {
+            "input": "supabase",
+            "preferred": "Supabase",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "supabase"
+        },
+        {
+            "input": "svelte",
+            "preferred": "Svelte",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "svelte"
+        },
+        {
+            "input": "svn",
+            "preferred": "SVN",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "svn"
+        },
+        {
+            "input": "swift",
+            "preferred": "Swift",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "swift"
+        },
+        {
+            "input": "swiftkey",
+            "preferred": "SwiftKey",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "swiftkey"
+        },
+        {
+            "input": "tauri",
+            "preferred": "Tauri",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tauri"
+        },
+        {
+            "input": "tcp",
+            "preferred": "TCP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tcp"
+        },
+        {
+            "input": "terraform",
+            "preferred": "Terraform",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "terraform"
+        },
+        {
+            "input": "thunderbird",
+            "preferred": "Thunderbird",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "thunderbird"
+        },
+        {
+            "input": "timescaledb",
+            "preferred": "TimescaleDB",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "timescaledb"
+        },
+        {
+            "input": "tls",
+            "preferred": "TLS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tls"
+        },
+        {
+            "input": "traefik",
+            "preferred": "Traefik",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "traefik"
+        },
+        {
+            "input": "tsf",
+            "preferred": "TSF",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tsf"
+        },
+        {
+            "input": "tsv",
+            "preferred": "TSV",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tsv"
+        },
+        {
+            "input": "tts",
+            "preferred": "TTS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tts"
+        },
+        {
+            "input": "tvos",
+            "preferred": "tvOS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "tvos"
+        },
+        {
+            "input": "typescript",
+            "preferred": "TypeScript",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "typescript"
+        },
+        {
+            "input": "typora",
+            "preferred": "Typora",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "typora"
+        },
+        {
+            "input": "ubuntu",
+            "preferred": "Ubuntu",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "ubuntu"
+        },
+        {
+            "input": "udp",
+            "preferred": "UDP",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "udp"
+        },
+        {
+            "input": "unidic",
+            "preferred": "UniDic",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "unidic"
+        },
+        {
+            "input": "ux",
+            "preferred": "UX",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "ux"
+        },
+        {
+            "input": "vagrant",
+            "preferred": "Vagrant",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vagrant"
+        },
+        {
+            "input": "valkey",
+            "preferred": "Valkey",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "valkey"
+        },
+        {
+            "input": "vault",
+            "preferred": "Vault",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vault"
+        },
+        {
+            "input": "vercel",
+            "preferred": "Vercel",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vercel"
+        },
+        {
+            "input": "via",
+            "preferred": "VIA",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "via"
+        },
+        {
+            "input": "vial",
+            "preferred": "Vial",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vial"
+        },
+        {
+            "input": "vim",
+            "preferred": "Vim",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vim"
+        },
+        {
+            "input": "vite",
+            "preferred": "Vite",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vite"
+        },
+        {
+            "input": "vitest",
+            "preferred": "Vitest",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vitest"
+        },
+        {
+            "input": "vivaldi",
+            "preferred": "Vivaldi",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vivaldi"
+        },
+        {
+            "input": "vllm",
+            "preferred": "vLLM",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vllm"
+        },
+        {
+            "input": "vue",
+            "preferred": "Vue",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vue"
+        },
+        {
+            "input": "vultr",
+            "preferred": "Vultr",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "vultr"
+        },
+        {
+            "input": "watchos",
+            "preferred": "watchOS",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "watchos"
+        },
+        {
+            "input": "webpack",
+            "preferred": "Webpack",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "webpack"
+        },
+        {
+            "input": "webrtc",
+            "preferred": "WebRTC",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "webrtc"
+        },
+        {
+            "input": "websocket",
+            "preferred": "WebSocket",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "websocket"
+        },
+        {
+            "input": "webstorm",
+            "preferred": "WebStorm",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "webstorm"
+        },
+        {
+            "input": "windows",
+            "preferred": "Windows",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "windows"
+        },
+        {
+            "input": "wordpress",
+            "preferred": "WordPress",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "wordpress"
+        },
+        {
+            "input": "xcode",
+            "preferred": "Xcode",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "xcode"
+        },
+        {
+            "input": "xml",
+            "preferred": "XML",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "xml"
+        },
+        {
+            "input": "yagni",
+            "preferred": "YAGNI",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "yagni"
+        },
+        {
+            "input": "yaml",
+            "preferred": "YAML",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "yaml"
+        },
+        {
+            "input": "youtube",
+            "preferred": "YouTube",
+            "behavior": "AUTO_ASCII",
+            "enabled": true,
+            "systemPresetId": "youtube"
+        },
+        {
+            "input": "zed",
+            "preferred": "Zed",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "zed"
+        },
+        {
+            "input": "zenz",
+            "preferred": "Zenz",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "zenz"
+        },
+        {
+            "input": "zmk",
+            "preferred": "ZMK",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "zmk"
+        },
+        {
+            "input": "zoom",
+            "preferred": "Zoom",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "zoom"
+        },
+        {
+            "input": "zsh",
+            "preferred": "Zsh",
+            "behavior": "CANDIDATE_ONLY",
+            "enabled": true,
+            "systemPresetId": "zsh"
+        }
+    ],
+    "autoUpdateEnglishPresets": true,
+    "preserveLearningOnCommitUndo": false,
+    "enableExternalDictionary": false
 }
