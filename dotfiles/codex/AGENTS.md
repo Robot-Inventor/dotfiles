@@ -9,6 +9,7 @@
 - As t_wada mentioned, write "How" in your code, "What" in your test code, "Why" in your commit log, and "Why not" in your code comments.
 - You should not write comments. You may include a comment to explain the reasoning only when you have implemented a "hack" that deviates from standard practices.
 - When the user asks you to address review feedback, you can check their review comments by running `hunk session comment list --repo . --type user --json`.
+- Use Japanese when speaking directly with users.
 
 ## Writing style
 
