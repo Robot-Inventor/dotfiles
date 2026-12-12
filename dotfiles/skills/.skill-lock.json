@@ -20,14 +20,14 @@
   ],
   "skills": {
     "ArkType": {
-      "commit": "e76db58c9f243355328a7a09dea4b20fe4cbc6d0",
+      "commit": "373f38ca5b765b3c19f30312534a3497f19e96b0",
       "installedAt": "2026-09-28T14:09:25.668Z",
       "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
       "skillPath": "skills/arktype/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-09T18:20:22.588Z"
+      "updatedAt": "2026-12-12T03:04:18.386Z"
     },
     "find-skills": {
       "installedAt": "2026-05-02T05:52:01.786Z",
@@ -104,22 +104,24 @@
       "updatedAt": "2026-10-20T17:47:20.038Z"
     },
     "ponytail-help": {
+      "commit": "ebd1742556064e4e87d94a8060ab19626d48bef8",
       "installedAt": "2026-08-10T20:47:27.569Z",
-      "skillFolderHash": "f293d9e0ecff5da72cb4accf8a9e4717892cf0ad",
+      "skillFolderHash": "ff3eb4f3801c77b95f8f1eae84a4978f5b97c3b7",
       "skillPath": "skills/ponytail-help/SKILL.md",
       "source": "DietrichGebert/ponytail",
       "sourceType": "github",
       "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-10-20T17:47:22.814Z"
+      "updatedAt": "2026-12-12T03:04:18.470Z"
     },
     "ponytail-review": {
+      "commit": "ebd1742556064e4e87d94a8060ab19626d48bef8",
       "installedAt": "2026-08-10T20:47:27.570Z",
-      "skillFolderHash": "8ad8430c42a6f8cd18758dddb70cfee399725de6",
+      "skillFolderHash": "9b36c08f8b581ba4ba1c6a77f63b17ba6c91eda9",
       "skillPath": "skills/ponytail-review/SKILL.md",
       "source": "DietrichGebert/ponytail",
       "sourceType": "github",
       "sourceUrl": "https://github.com/DietrichGebert/ponytail.git",
-      "updatedAt": "2026-10-20T17:47:32.505Z"
+      "updatedAt": "2026-12-12T03:04:18.566Z"
     },
     "prove-it-diagnostics": {
       "installedAt": "2026-07-03T14:16:10.530Z",
@@ -142,23 +144,24 @@
       "updatedAt": "2026-12-05T09:22:26.726Z"
     },
     "review-loop": {
-      "commit": "eb9ce144123d04d095f31654283d12a6e2f7fc38",
+      "commit": "373f38ca5b765b3c19f30312534a3497f19e96b0",
       "installedAt": "2026-06-28T16:50:21.827Z",
-      "skillFolderHash": "6db8ebc060c92b05202ee2aeee94818c9f308ed4",
+      "skillFolderHash": "8adf36b8f2d59bb200e1764d1cf9f2f43dc74627",
       "skillPath": "skills/review-loop/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-09T13:54:53.572Z"
+      "updatedAt": "2026-12-11T17:00:29.939Z"
     },
     "security-audit": {
+      "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
       "installedAt": "2026-10-22T15:56:42.683Z",
-      "skillFolderHash": "ccbc33ed119b28c3ef7b44a7e2081ab191ad63af",
+      "skillFolderHash": "c6fdebdf88c1098f17d5c1943f3c548547b20d56",
       "skillPath": "skills/security-audit/SKILL.md",
       "source": "cloudflare/security-audit-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
-      "updatedAt": "2026-10-22T15:56:42.683Z"
+      "updatedAt": "2026-12-10T20:23:45.591Z"
     },
     "simple-engineering": {
       "commit": "e76db58c9f243355328a7a09dea4b20fe4cbc6d0",
@@ -171,14 +174,15 @@
       "updatedAt": "2026-12-09T18:20:22.676Z"
     },
     "tdd": {
+      "commit": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
       "installedAt": "2026-11-10T21:54:08.779Z",
       "pluginName": "mattpocock-skills",
-      "skillFolderHash": "667dbdd00c09d0e2189e082986e6a4d61a67c2a6",
+      "skillFolderHash": "c1721392e602fd19c205036c1e79a375ffca7690",
       "skillPath": "skills/engineering/tdd/SKILL.md",
       "source": "mattpocock/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/mattpocock/skills.git",
-      "updatedAt": "2026-11-10T21:54:08.779Z"
+      "updatedAt": "2026-12-11T17:00:30.053Z"
     },
     "web-master": {
       "installedAt": "2026-08-09T19:15:35.264Z",
