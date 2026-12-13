@@ -19,15 +19,15 @@
     "zed"
   ],
   "skills": {
-    "ArkType": {
+    "arktype": {
       "commit": "373f38ca5b765b3c19f30312534a3497f19e96b0",
-      "installedAt": "2026-09-28T14:09:25.668Z",
+      "installedAt": "2026-12-13T14:39:07.869Z",
       "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
       "skillPath": "skills/arktype/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-12T03:04:18.386Z"
+      "updatedAt": "2026-12-13T14:39:07.869Z"
     },
     "find-skills": {
       "installedAt": "2026-05-02T05:52:01.786Z",
