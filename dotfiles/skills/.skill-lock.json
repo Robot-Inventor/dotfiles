@@ -20,14 +20,14 @@
   ],
   "skills": {
     "arktype": {
-      "commit": "373f38ca5b765b3c19f30312534a3497f19e96b0",
+      "commit": "38b3e4cf14e21ecd0f03719900422e719b6ef712",
       "installedAt": "2026-12-13T14:39:07.869Z",
-      "skillFolderHash": "9c6cf383f1dfe302b985feb821b16ecfe3a1fc6e",
+      "skillFolderHash": "e56b323ef829ff305df7cdeb81f548edf851b355",
       "skillPath": "skills/arktype/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-13T14:39:07.869Z"
+      "updatedAt": "2026-12-13T15:26:47.766Z"
     },
     "find-skills": {
       "installedAt": "2026-05-02T05:52:01.786Z",
