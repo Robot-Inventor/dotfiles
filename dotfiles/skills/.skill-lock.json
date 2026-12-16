@@ -30,13 +30,14 @@
       "updatedAt": "2026-12-13T15:26:47.766Z"
     },
     "find-skills": {
+      "commit": "aa68c188ed117887708f51c7cc051a837e2f955f",
       "installedAt": "2026-05-02T05:52:01.786Z",
-      "skillFolderHash": "76a98a285cb0434f3d39e1a873823556330e398b",
+      "skillFolderHash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/vercel-labs/skills.git",
-      "updatedAt": "2026-07-19T12:58:02.375Z"
+      "updatedAt": "2026-12-16T16:50:57.582Z"
     },
     "grilling": {
       "commit": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
@@ -58,14 +59,14 @@
       "updatedAt": "2026-11-11T00:42:13.093Z"
     },
     "modern-web-guidance": {
-      "commit": "583b65a74d801452949eee62242c1e432b804b1e",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
       "installedAt": "2026-11-10T21:10:38.859Z",
-      "skillFolderHash": "ab1fd09aa5c32e4d395b4cedd2a6660d06caf098",
+      "skillFolderHash": "2b24eced9111ad682a74731e01e22ea9f4d939d7",
       "skillPath": "skills/modern-web-guidance/SKILL.md",
       "source": "GoogleChrome/modern-web-guidance",
       "sourceType": "github",
       "sourceUrl": "https://github.com/GoogleChrome/modern-web-guidance.git",
-      "updatedAt": "2026-12-08T08:39:11.963Z"
+      "updatedAt": "2026-12-16T16:50:57.892Z"
     },
     "ponytail": {
       "installedAt": "2026-08-10T20:47:27.563Z",
@@ -144,24 +145,24 @@
       "updatedAt": "2026-12-05T09:22:26.726Z"
     },
     "review-loop": {
-      "commit": "373f38ca5b765b3c19f30312534a3497f19e96b0",
+      "commit": "bcec429237a6ae4aca92b4b9effadf7d5f11e585",
       "installedAt": "2026-06-28T16:50:21.827Z",
-      "skillFolderHash": "8adf36b8f2d59bb200e1764d1cf9f2f43dc74627",
+      "skillFolderHash": "c607c02e9077dc2de569cc3cbe0cab8a08fa62bc",
       "skillPath": "skills/review-loop/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-11T17:00:29.939Z"
+      "updatedAt": "2026-12-16T16:50:57.570Z"
     },
     "security-audit": {
-      "commit": "b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+      "commit": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9",
       "installedAt": "2026-10-22T15:56:42.683Z",
-      "skillFolderHash": "c6fdebdf88c1098f17d5c1943f3c548547b20d56",
+      "skillFolderHash": "bac9f3c7159c8e4a8f8d6eaca3af9bc1dafe6bfa",
       "skillPath": "skills/security-audit/SKILL.md",
       "source": "cloudflare/security-audit-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
-      "updatedAt": "2026-12-10T20:23:45.591Z"
+      "updatedAt": "2026-12-16T16:50:57.971Z"
     },
     "simple-engineering": {
       "commit": "e76db58c9f243355328a7a09dea4b20fe4cbc6d0",
