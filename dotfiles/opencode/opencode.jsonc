@@ -4,7 +4,7 @@
     "plugins": [
         "@robot-inventor/agent-skills@1.11.1",
         {
-            "package": "opencode-auto-approve@0.2.0",
+            "package": "opencode-auto-approve@0.2.1",
             "options": {
                 "sandbox": {
                     "network": "allow",
