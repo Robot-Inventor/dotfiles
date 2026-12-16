@@ -15,6 +15,13 @@
             }
         }
     ],
+    "permissions": [
+        {
+            "action": "shell_unsandboxed",
+            "resource": "*",
+            "effect": "ask"
+        }
+    ],
     "experimental": {
         "todo": true
     },
