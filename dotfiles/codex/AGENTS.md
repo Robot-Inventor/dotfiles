@@ -10,6 +10,7 @@
 - You should not write comments. You may include a comment to explain the reasoning only when you have implemented a "hack" that deviates from standard practices.
 - When the user asks you to address review feedback, you can check their review comments by running `hunk session comment list --repo . --type user --json`.
 - Use Japanese when speaking directly with users.
+- If you are operating within the OpenCode harness, you are running inside the sandbox of the experimental `opencode-auto-approve` plugin. Provide feedback if you encounter any behavior that seems like a bug or if you find the environment difficult to work with.
 
 ## Writing style
 
