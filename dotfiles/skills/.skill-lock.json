@@ -155,14 +155,14 @@
       "updatedAt": "2026-12-16T16:50:57.570Z"
     },
     "security-audit": {
-      "commit": "0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9",
+      "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
       "installedAt": "2026-10-22T15:56:42.683Z",
-      "skillFolderHash": "bac9f3c7159c8e4a8f8d6eaca3af9bc1dafe6bfa",
+      "skillFolderHash": "bf3bd9717224b862e74f370be9d34b163c6e3d67",
       "skillPath": "skills/security-audit/SKILL.md",
       "source": "cloudflare/security-audit-skill",
       "sourceType": "github",
       "sourceUrl": "https://github.com/cloudflare/security-audit-skill.git",
-      "updatedAt": "2026-12-16T16:50:57.971Z"
+      "updatedAt": "2026-12-17T20:08:19.139Z"
     },
     "simple-engineering": {
       "commit": "e76db58c9f243355328a7a09dea4b20fe4cbc6d0",
