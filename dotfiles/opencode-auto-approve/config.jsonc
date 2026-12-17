@@ -3,5 +3,6 @@
     "network": "allow",
     "onUnpermittedPath": "ask",
     "readwritePaths": [],
-    "readonlyPaths": []
+    "readonlyPaths": [],
+    "autoApprove": true
 }
