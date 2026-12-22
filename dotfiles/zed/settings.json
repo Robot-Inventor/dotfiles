@@ -88,7 +88,7 @@
         "OpenCode Bridge": {
             "args": ["--show-synthetic", "--shell-terminal", "--toks", "--cache-rate"],
             "default_config_options": {
-                "reasoning_effort": "high",
+                "reasoning_effort": "low",
                 "model": "opencode-go/deepseek-v4.1-flash"
             },
             "type": "custom",
