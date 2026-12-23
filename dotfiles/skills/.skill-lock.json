@@ -158,14 +158,14 @@
       "updatedAt": "2026-12-05T09:22:26.726Z"
     },
     "review-loop": {
-      "commit": "bcec429237a6ae4aca92b4b9effadf7d5f11e585",
+      "commit": "7bb8ddd112f7d190ad4869e4102a74b48b0331a9",
       "installedAt": "2026-06-28T16:50:21.827Z",
-      "skillFolderHash": "c607c02e9077dc2de569cc3cbe0cab8a08fa62bc",
+      "skillFolderHash": "a8e2f8a7535261395cb3c78cf9b44258de9daf2a",
       "skillPath": "skills/review-loop/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-16T16:50:57.570Z"
+      "updatedAt": "2026-12-23T20:47:55.691Z"
     },
     "security-audit": {
       "commit": "ff8913ca900023b4b50b7d0db54fb9c321d7d29f",
