@@ -12,7 +12,7 @@
     },
     "plugins": [
         {
-            "package": "opencode-visual-cache@latest",
+            "package": "opencode-visual-cache@1.7.5",
             "options": {
                 "enabled": true
             }
