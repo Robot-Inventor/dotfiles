@@ -141,3 +141,7 @@ variants = [
     { os = "macos", target = "~/.config/zed" },
     { os = "linux", target = "~/.config/zed" }
 ]
+
+[dotfiles.rex]
+source = "~/dotfiles/dotfiles/rex/config.ini"
+variants = [{ os = "windows", target = "~/AppData/Local/Superlogical/Rex/config.ini" }]
