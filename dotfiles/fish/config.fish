@@ -11,3 +11,10 @@ if status is-interactive
 
     starship init fish | source
 end
+
+function gcd
+    set -l repo (ghq list --full-path | fzf --no-multi --height=40% --layout=reverse --border)
+    if test -n "$repo"
+        cd -- "$repo"
+    end
+end

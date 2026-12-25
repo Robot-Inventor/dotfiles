@@ -92,6 +92,8 @@ hunk = "latest"
 "npm:@bitkyc08/opencodex" = { version = "latest", os = ["windows", "macos"] }
 "npm:@opencode/browse" = { version = "latest", os = ["windows"] }
 "github:Robot-Inventor/opencode-acp-bridge" = "latest"
+"ghq" = "latest"
+"fzf" = "latest"
 
 [dotfiles]
 "~/.config/mise/config.toml" = "~/dotfiles/mise.toml"

@@ -15,3 +15,10 @@ Remove-Item Alias:ni -Force -ErrorAction Ignore
 Invoke-Expression (&starship init powershell)
 
 (&mise activate pwsh) | Out-String | Invoke-Expression
+
+function gcd {
+    $repo = ghq list --full-path | fzf --no-multi --height=40% --layout=reverse --border
+    if ($repo) {
+        Set-Location -LiteralPath $repo
+    }
+}
