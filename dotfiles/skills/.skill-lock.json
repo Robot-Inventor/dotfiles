@@ -33,14 +33,14 @@
       "updatedAt": "2026-12-13T15:26:47.766Z"
     },
     "deep-refactor": {
-      "commit": "7d5b386ab9bf78d0ebf5738efed8951e6ecbbd88",
+      "commit": "a5b7353ef510fc636dc27eed60f8434f9180a839",
       "installedAt": "2026-12-23T20:00:58.138Z",
-      "skillFolderHash": "7c50387cc811154c85103bcd29c160f34c23e6d9",
+      "skillFolderHash": "1a52b83a0b585b0a370a6c57f13b512fc560fba2",
       "skillPath": "skills/deep-refactor/SKILL.md",
       "source": "Robot-Inventor/agent-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/agent-skills.git",
-      "updatedAt": "2026-12-24T17:19:49.441Z"
+      "updatedAt": "2026-12-25T06:37:12.921Z"
     },
     "find-skills": {
       "commit": "248fea646fa7fdc2ebee05b7c083550047bc884b",
