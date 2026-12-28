@@ -1,0 +1,5 @@
+[character]
+disabled = false
+format = '[$symbol]($style) '
+success_symbol = "[\\(*'-'\\)>](green)"
+error_symbol = "[\\(x_x\\)>](red)"

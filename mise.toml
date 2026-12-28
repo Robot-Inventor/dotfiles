@@ -105,6 +105,7 @@ hunk = "latest"
 "~/.config/opencode-auto-approve/config.jsonc" = "~/dotfiles/dotfiles/opencode-auto-approve/config.jsonc"
 "~/.local/state/browse/auto-update.json" = "~/dotfiles/dotfiles/opencode/auto-update.json"
 "~/.config/otty/config.toml" = { source = "~/dotfiles/dotfiles/otty/config.toml", mode = "template" }
+"~/.config/starship.toml" = "~/dotfiles/dotfiles/starship/starship.toml"
 "~/.config/hunk/config.toml" = "~/dotfiles/dotfiles/hunk/config.toml"
 "~/.codex/AGENTS.md" = "~/dotfiles/dotfiles/codex/AGENTS.md"
 "~/.codex/config.toml/settings" = { source = "~/dotfiles/dotfiles/codex/config.toml", template = "tera", merge = true }
