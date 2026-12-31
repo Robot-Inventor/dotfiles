@@ -189,14 +189,14 @@
       "updatedAt": "2026-12-17T20:08:19.139Z"
     },
     "seo-master": {
-      "commit": "d26999da0b26d1904ec93ece41ee7b9e7b2a637a",
+      "commit": "eaf3e8a9549a50dfdb6d706a3fddda4df3b7200d",
       "installedAt": "2026-12-30T07:58:25.214Z",
-      "skillFolderHash": "94963383f8927b2f75295e9c58ebef5c79bf0986",
+      "skillFolderHash": "dddfa89846655aac94fb994700c2ca35f808080b",
       "skillPath": "skills/seo-master/SKILL.md",
       "source": "Robot-Inventor/private-skills",
       "sourceType": "github",
       "sourceUrl": "https://github.com/Robot-Inventor/private-skills.git",
-      "updatedAt": "2026-12-30T07:58:25.214Z"
+      "updatedAt": "2026-12-31T08:15:12.830Z"
     },
     "simple-engineering": {
       "commit": "e76db58c9f243355328a7a09dea4b20fe4cbc6d0",
