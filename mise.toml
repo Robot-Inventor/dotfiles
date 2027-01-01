@@ -94,6 +94,7 @@ hunk = "latest"
 "github:Robot-Inventor/opencode-acp-bridge" = "latest"
 "ghq" = "latest"
 "fzf" = "latest"
+"github:CoreyKaylor/diffbandit" = "latest"
 
 [dotfiles]
 "~/.config/mise/config.toml" = "~/dotfiles/mise.toml"
@@ -103,6 +104,7 @@ hunk = "latest"
 "~/.config/opencode/opencode.jsonc" = "~/dotfiles/dotfiles/opencode/opencode.jsonc"
 "~/.config/opencode/cli.json" = "~/dotfiles/dotfiles/opencode/cli.json"
 "~/.config/opencode-auto-approve/config.jsonc" = "~/dotfiles/dotfiles/opencode-auto-approve/config.jsonc"
+"~/.config/diffbandit/config.toml" = "~/dotfiles/dotfiles/diffbandit/config.toml"
 "~/.local/state/browse/auto-update.json" = "~/dotfiles/dotfiles/opencode/auto-update.json"
 "~/.config/otty/config.toml" = { source = "~/dotfiles/dotfiles/otty/config.toml", mode = "template" }
 "~/.config/starship.toml" = "~/dotfiles/dotfiles/starship/starship.toml"
